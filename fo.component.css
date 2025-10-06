@@ -1,0 +1,22 @@
+table{
+    margin: 250px auto ;
+    border: 3px solid black;
+    border-collapse: collapse;
+}
+thead{
+    height: 80px;
+    background-color: crimson;
+    font-style: italic;
+    font-size: 24px;
+}
+th{
+    border: 3px solid black;
+    text-align: center;
+    width: 200px;
+}
+td{
+    padding: 10px;
+    margin: 0;
+    border: 1px solid grey;
+    text-align: center;
+}
